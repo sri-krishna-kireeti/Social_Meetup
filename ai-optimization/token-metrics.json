@@ -1,0 +1,13 @@
+{
+    "project": "social-meetups",
+    "estimated_total_tokens": 85000,
+    "sessions": [
+        {
+            "session_id": "9b72f8e4-d229-4fe8-8e47-0189268dab80",
+            "phase": "Event Discovery & Creation",
+            "status": "completed",
+            "notes": "Added Nominatim geocoding address searches, custom activities, and datetime previews, resolved volume caching and relative import mapping bugs."
+        }
+    ],
+    "last_updated": "2026-06-08T17:38:00Z"
+}

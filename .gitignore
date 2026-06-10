@@ -1,0 +1,29 @@
+# Python virtual environments & caches
+venv/
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.mypy_cache/
+
+# Next.js / Node / Frontend
+node_modules/
+.next/
+out/
+build/
+dist/
+.npm/
+
+# Local config / environment
+.env
+.env.local
+.env.*.local
+
+# IDE & System files
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+
+# Exclude all markdown files (as requested by user)
+*.md
